@@ -1,0 +1,9 @@
+# Build artifacts (Eclipse CDT)
+Debug/
+Release/
+*.o
+*.exe
+
+# Doxygen generated output
+html/
+latex/
